@@ -1,0 +1,282 @@
+{
+  "provider": "PixelLab",
+  "created": "2026-12-08",
+  "assets": [
+    {
+      "path": "characters/lia/south.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/south.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/east.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/north.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/north.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/west.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/south-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/south-east.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/north-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/north-east.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/north-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/north-west.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/south-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/rotations/south-west.png?t=1796753860"
+    },
+    {
+      "path": "characters/lia/walk-east-0.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/cb06021b-c38b-41f2-ad40-5bcb51b50248/east/0.png?t=1796754166971"
+    },
+    {
+      "path": "characters/lia/walk-east-1.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/cb06021b-c38b-41f2-ad40-5bcb51b50248/east/1.png?t=1796754166971"
+    },
+    {
+      "path": "characters/lia/walk-east-2.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/cb06021b-c38b-41f2-ad40-5bcb51b50248/east/2.png?t=1796754166971"
+    },
+    {
+      "path": "characters/lia/walk-east-3.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/cb06021b-c38b-41f2-ad40-5bcb51b50248/east/3.png?t=1796754166971"
+    },
+    {
+      "path": "characters/lia/walk-west-0.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/187c8c37-71ce-461e-b89a-287964b50c0d/west/0.png?t=1796754164521"
+    },
+    {
+      "path": "characters/lia/walk-west-1.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/187c8c37-71ce-461e-b89a-287964b50c0d/west/1.png?t=1796754164521"
+    },
+    {
+      "path": "characters/lia/walk-west-2.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/187c8c37-71ce-461e-b89a-287964b50c0d/west/2.png?t=1796754164521"
+    },
+    {
+      "path": "characters/lia/walk-west-3.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/187c8c37-71ce-461e-b89a-287964b50c0d/west/3.png?t=1796754164521"
+    },
+    {
+      "path": "characters/lia/walk-south-0.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/d8dd2224-80dd-4205-a1e4-4207dd3ef94e/south/0.png?t=1796754163035"
+    },
+    {
+      "path": "characters/lia/walk-south-1.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/d8dd2224-80dd-4205-a1e4-4207dd3ef94e/south/1.png?t=1796754163035"
+    },
+    {
+      "path": "characters/lia/walk-south-2.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/d8dd2224-80dd-4205-a1e4-4207dd3ef94e/south/2.png?t=1796754163035"
+    },
+    {
+      "path": "characters/lia/walk-south-3.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/d8dd2224-80dd-4205-a1e4-4207dd3ef94e/south/3.png?t=1796754163035"
+    },
+    {
+      "path": "characters/lia/walk-north-0.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/dc8dd3e1-1a02-46a9-986f-aef72e99655b/north/0.png?t=1796754162673"
+    },
+    {
+      "path": "characters/lia/walk-north-1.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/dc8dd3e1-1a02-46a9-986f-aef72e99655b/north/1.png?t=1796754162673"
+    },
+    {
+      "path": "characters/lia/walk-north-2.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/dc8dd3e1-1a02-46a9-986f-aef72e99655b/north/2.png?t=1796754162673"
+    },
+    {
+      "path": "characters/lia/walk-north-3.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0b052b31-d931-4025-afd1-04e04b125f33/animations/dc8dd3e1-1a02-46a9-986f-aef72e99655b/north/3.png?t=1796754162673"
+    },
+    {
+      "path": "familiars/owl/south.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/south.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/south.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/east.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/north.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/north.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/west.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/south-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/south-east.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/north-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/north-east.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/north-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/north-west.png?t=1796754297"
+    },
+    {
+      "path": "familiars/owl/south-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0148c421-8274-4a62-bbe0-e3c7c0ed106d/rotations/south-west.png?t=1796754297"
+    },
+    {
+      "path": "enemies/book/south.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/south.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/south.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/east.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/north.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/north.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/west.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/south-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/south-east.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/north-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/north-east.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/north-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/north-west.png?t=1796754288"
+    },
+    {
+      "path": "enemies/book/south-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/0a93776e-e714-4e47-9d8e-f16c20fc68f5/rotations/south-west.png?t=1796754288"
+    },
+    {
+      "path": "bosses/curator/south.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/south.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/south.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/east.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/north.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/north.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/west.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/south-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/south-east.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/north-east.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/north-east.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/north-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/north-west.png?t=1796754306"
+    },
+    {
+      "path": "bosses/curator/south-west.png",
+      "url": "https://backblaze.pixellab.ai/file/pixellab-characters/d4761735-ae5b-4845-9602-38ef82fabc63/2c10f997-e159-40e5-b3c9-1cf66a5416ab/rotations/south-west.png?t=1796754306"
+    },
+    {
+      "path": "familiars/cat.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/7de1a01b-ee7e-4a05-b143-7563137eaeea/download"
+    },
+    {
+      "path": "familiars/toad.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/bbea60ac-7662-4808-beec-fe1b5606e5f2/download"
+    },
+    {
+      "path": "familiars/solar.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/cd3ad866-ef23-476b-ad10-0feb2b809a96/download"
+    },
+    {
+      "path": "backgrounds/academy.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/6c26fe22-c944-4495-a03a-01a1e3ef850a/download"
+    },
+    {
+      "path": "tilesets/courtyard.png",
+      "url": "https://api.pixellab.ai/mcp/tilesets/1094a805-2673-4502-a17c-53f5854e2592/image"
+    },
+    {
+      "path": "tilesets/courtyard-metadata.json",
+      "url": "https://api.pixellab.ai/mcp/tilesets/1094a805-2673-4502-a17c-53f5854e2592/metadata"
+    },
+    {
+      "path": "enemies/armor.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/4f6535ed-1ede-401b-a213-6be30db7cf92/download"
+    },
+    {
+      "path": "enemies/raven.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/b5f15bac-31c8-4b79-8257-32ba62a7a22f/download"
+    },
+    {
+      "path": "enemies/root.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/f5e04dcd-b4e5-4e4a-af84-1b5cf278a742/download"
+    },
+    {
+      "path": "enemies/spirit.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/e3c50093-545d-4a15-9f8e-f38fe2b7a018/download"
+    },
+    {
+      "path": "enemies/firefly.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/c5374b26-6fcb-4c30-8e63-d74485f93120/download"
+    },
+    {
+      "path": "enemies/golem.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/5b1eab66-e2ca-4838-a955-72e2af4db497/download"
+    },
+    {
+      "path": "enemies/spider.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/e23b4d0b-81e6-4140-9fa8-ae970717fb4b/download"
+    },
+    {
+      "path": "tilesets/props/building.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/a48d02fc-33ab-4c2e-861b-9619bb903359/download"
+    },
+    {
+      "path": "tilesets/props/tree.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/d370e9cc-cf5a-459e-a96d-084068a71a7b/download"
+    },
+    {
+      "path": "tilesets/props/jar.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/11eb5993-9dc7-4909-a6d7-0ec0d264bebb/download"
+    },
+    {
+      "path": "tilesets/props/fountain.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/05d5c272-8d33-4d5b-9a32-77926c035cad/download"
+    },
+    {
+      "path": "tilesets/props/bench.png",
+      "url": "https://api.pixellab.ai/mcp/map-objects/1e271062-6cca-4cc5-9747-3d824ea654b0/download"
+    }
+  ]
+}

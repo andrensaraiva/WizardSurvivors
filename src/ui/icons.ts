@@ -1,0 +1,23 @@
+const paths: Record<string, string> = {
+  academy: '<path d="m3 10 9-6 9 6M5 10v10h14V10M9 20v-6h6v6M2 20h20M12 2v2"/>',
+  play: '<path d="m9 5 10 7-10 7V5Z"/>',
+  book: '<path d="M12 5v15M12 5C8 2 3 4 3 4v15s5-2 9 1c4-3 9-1 9-1V4s-5-2-9 1Z"/>',
+  familiar: '<path d="m6 8-2-5 6 3h4l6-3-2 5c5 9-1 13-6 13S1 17 6 8Z"/><path d="M8 12h1m6 0h1m-6 4 2 1 2-1"/>',
+  orders: '<path d="m12 2 8 4v6c0 6-8 10-8 10S4 18 4 12V6l8-4Z"/><path d="m12 7 2 4 4 1-4 2-2 4-2-4-4-2 4-1 2-4Z"/>',
+  upgrade: '<path d="m12 3 3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6Zm7 0v4m-2-2h4"/>',
+  trophy: '<path d="M7 3h10v7a5 5 0 0 1-10 0V3Zm0 2H3v3c0 3 4 4 4 4m10-7h4v3c0 3-4 4-4 4M12 15v6m-5 0h10"/>',
+  history: '<path d="M3 11a9 9 0 1 1 2 7M3 4v7h7m2-5v6l4 2"/>',
+  settings: '<path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm-2-5h4l1 3 3 1 3 2v4l-3 2-1 3-3 3h-4l-1-3-3-1-3-2v-4l3-2 1-3 3-3Z"/>',
+  arrow: '<path d="M4 12h16m-6-6 6 6-6 6"/>',
+  chevron: '<path d="m9 5 7 7-7 7"/>',
+  coin: '<circle cx="12" cy="12" r="9"/><path d="m12 7 4 5-4 5-4-5 4-5Z"/>',
+  fragment: '<path d="m12 2 7 6-2 11-5 3-5-3L5 8l7-6Zm0 0v20M5 8h14"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
+  leaf: '<path d="M20 3c-8-1-16 2-16 9 0 5 6 8 10 4S20 3 20 3ZM3 21 15 9"/>',
+  close: '<path d="m6 6 12 12M6 18 18 6"/>',
+  menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  pause: '<path d="M8 4v16M16 4v16"/>',
+  spark: '<path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z"/>',
+  lock: '<rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V6a4 4 0 0 1 8 0v4m-4 4v3"/>',
+};
+export const icon = (name: string, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] ?? paths.spark}</svg>`;

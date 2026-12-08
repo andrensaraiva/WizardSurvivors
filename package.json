@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "test:production": "node scripts/smoke-build.mjs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",
