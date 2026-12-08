@@ -58,8 +58,8 @@ Consulte o backlog priorizado ao final do registro antes de iniciar uma nova fun
 - Arte PixelLab integrada; animações completas e refinamento final de UI/VFX pendentes.
 - 20 testes automatizados de regras/saves/partida, oito de navegador e smoke da
   build em subpasta passaram. Demo e expedição vencidas pela simulação na seed de teste.
-- Workflow de GitHub Pages preparado e serviço habilitado; confirmar publicação
-  no fechamento de `EXECUTADO.md` antes de considerar o marco online entregue.
+- GitHub Pages publicado e verificado com sucesso; prova e URL em `EXECUTADO.md`.
+  Isso entrega a hospedagem do frontend. Os serviços online de Supabase seguem pendentes.
 
 Prioridade imediata após a entrega: playtest humano e dispositivos físicos, animações
 e coleção. A etapa Supabase continua pendente, sem conexão ou credenciais fictícias.

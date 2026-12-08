@@ -77,8 +77,15 @@
 - Permissões de push/admin verificadas sem gravar ou exibir tokens.
 - GitHub Pages habilitado via API com `build_type: workflow`.
 - URL configurada: `https://andrensaraiva.github.io/WizardSurvivors/`.
-- Primeiro commit de fundação criado (`999e57c`). Push e deploy final ainda serão
-  registrados abaixo após confirmação real. URL configurada não significa deploy concluído.
+- Commits enviados: `999e57c` (fundação), `9cdbc48` (jogo/arte/testes) e
+  `8ca8594` (documentação/continuidade). Alterações finais de documentação acompanham
+  o fechamento da versão; consulte `git log` para o HEAD mais recente.
+- **Deploy confirmado com sucesso** pelo workflow
+  [48135211626](https://github.com/andrensaraiva/WizardSurvivors/actions/runs/48135211626),
+  SHA `8ca859471eb4a822ca9a02294dafa82540a41d94`: jobs build e deploy concluídos.
+- URL pública verificada com HTTP 200 e teste Chromium no próprio endereço:
+  academia/assets carregados, início de partida, canvas visível, pausa, resultado,
+  zero erros de runtime e hooks de debug ausentes.
 
 ### Limitações conhecidas / não implementado
 
@@ -117,4 +124,15 @@
    resiliente e validação de resultados server-side antes de liberar rankings.
 5. Expandir mapas/conteúdo depois de estabilizar o loop e a progressão.
 
-O estado confirmado do deploy será incluído no fechamento abaixo.
+### Fechamento
+
+Primeira versão jogável publicada e verificada em **08/12/2026**:
+[Spellbound Academy](https://andrensaraiva.github.io/WizardSurvivors/).
+Repositório: [andrensaraiva/WizardSurvivors](https://github.com/andrensaraiva/WizardSurvivors).
+Versão de referência: **v0.1.0**. Os documentos de planejamento e execução são
+arquivos distintos e devem acompanhar cada nova sessão.
+
+Os testes completos também passaram no ambiente Ubuntu do GitHub Actions.
+O servidor local de QA foi encerrado; use `npm.cmd run dev` para abrir novamente.
+O produto entregue é a primeira vertical slice, com as limitações listadas acima;
+as etapas futuras do pedido original não foram declaradas concluídas.

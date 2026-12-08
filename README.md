@@ -6,6 +6,8 @@ familiares e expedições Survivors-like em português brasileiro.
 **Primeira entrega:** versão 0.1.0 jogável, com demonstração de 3 minutos e expedição
 de 15 minutos. O modo online com Supabase faz parte de uma etapa posterior.
 
+**[Jogar a versão publicada](https://andrensaraiva.github.io/WizardSurvivors/)**
+
 ## Executar
 
 Requer Node **22.12.0 ou superior compatível** e npm. No PowerShell deste computador,
